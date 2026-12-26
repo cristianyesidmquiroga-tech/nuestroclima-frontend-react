@@ -1,0 +1,7 @@
+{
+  "ignorar": {
+    "seo": [
+      { "ruta": "index.html", "motivo": "dashboard interno del clima de la finca: lo usan los de la finca, no es una pagina para buscadores" }
+    ]
+  }
+}
